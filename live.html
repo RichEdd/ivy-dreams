@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Ivy Dreams — Live Auction</title>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <div class="brand"><span class="logo"></span> Ivy Dreams</div>
+      <div class="search"><input placeholder="Search brands, styles, SKU, seller..."/></div>
+      <div class="actions">
+        <a class="btn ghost" href="browse.html">Browse</a>
+        <a class="btn ghost" href="live.html">Live</a>
+        <a class="btn ghost" href="sell.html">Sell</a>
+        <a class="btn" href="auth.html">Sign in</a>
+        <a class="btn ivy" href="dashboard.html">Dashboard</a>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+<h1>Live Auction</h1>
+<div class="flex">
+  <div class="left">
+    <div class="live"></div>
+    <div class="bidbar">
+      <div class="price">$1,250</div>
+      <div class="timer">03:00</div>
+      <button class="btn ivy" id="bidBtn">Bid +$25</button>
+      <button class="btn" id="fastBid">Quick +$100</button>
+      <span class="badge">Low latency</span>
+      <span class="badge">Anti‑sniping extends timer</span>
+    </div>
+    <fieldset style="margin-top:16px">
+      <legend>Bid history</legend>
+      <table class="table">
+        <tr><th>Time</th><th>Bidder</th><th>Amount</th></tr>
+        <tr><td>00:42</td><td>@baghunter</td><td>$1,225</td></tr>
+        <tr><td>00:36</td><td>@maria_luxe</td><td>$1,250</td></tr>
+      </table>
+    </fieldset>
+  </div>
+  <div class="right">
+    <div class="card" style="padding:12px">
+      <div style="font-weight:700">Live chat</div>
+      <div class="chat">
+        <div class="messages">
+          <div>@host: Welcome to Ivy Dreams Live!</div>
+          <div>@maria_luxe: Is it full set?</div>
+          <div>@host: Includes dust bag & tags.</div>
+        </div>
+        <form class="composer" id="composer">
+          <input placeholder="Send a message..." />
+          <button class="btn ivy" type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+    <div class="card" style="padding:12px;margin-top:12px">
+      <div style="font-weight:700;margin-bottom:6px">Next in queue</div>
+      <div class="list">
+        <span class="badge">Chanel Classic Flap</span>
+        <span class="badge">Fendi Baguette</span>
+        <span class="badge">Gucci Jackie 1961</span>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+  <footer class="footer">
+    <div class="container">
+      <div class="list">
+        <span class="badge">Buyer Protection</span>
+        <span class="badge">Verified Authentication</span>
+        <span class="badge">24/7 Support</span>
+        <span class="badge">Secure Payments</span>
+      </div>
+      <p style="color:#64748b;margin-top:10px">© Ivy Dreams  2025 • Mockup prototype</p>
+    </div>
+  </footer>
+</body>
+</html>

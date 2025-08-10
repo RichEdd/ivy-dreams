@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Ivy Dreams — Dashboard</title>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <div class="brand"><span class="logo"></span> Ivy Dreams</div>
+      <div class="search"><input placeholder="Search brands, styles, SKU, seller..."/></div>
+      <div class="actions">
+        <a class="btn ghost" href="browse.html">Browse</a>
+        <a class="btn ghost" href="live.html">Live</a>
+        <a class="btn ghost" href="sell.html">Sell</a>
+        <a class="btn" href="auth.html">Sign in</a>
+        <a class="btn ivy" href="dashboard.html">Dashboard</a>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+<h1>Seller Dashboard</h1>
+<div class="kpi">
+  <div class="item"><div style="color:var(--muted);font-size:12px">Live today</div><div style="font-weight:800">3</div></div>
+  <div class="item"><div style="color:var(--muted);font-size:12px">Net sales (30d)</div><div style="font-weight:800">$48,230</div></div>
+  <div class="item"><div style="color:var(--muted);font-size:12px">Payout pending</div><div style="font-weight:800">$3,120</div></div>
+</div>
+<fieldset style="margin-top:16px">
+  <legend>My listings</legend>
+  <table class="table">
+    <tr><th>Item</th><th>Status</th><th>Current</th><th>Ends</th><th>Actions</th></tr>
+    <tr><td>Chanel Classic Flap</td><td>Live</td><td>$4,900</td><td>00:47</td><td><a class="btn" href="live.html">Open</a></td></tr>
+    <tr><td>Gucci Marmont</td><td>Scheduled</td><td>—</td><td>Aug 12</td><td><a class="btn" href="sell.html">Edit</a></td></tr>
+    <tr><td>Fendi Baguette</td><td>Draft</td><td>—</td><td>—</td><td><a class="btn" href="sell.html">Continue</a></td></tr>
+  </table>
+</fieldset>
+</main>
+  <footer class="footer">
+    <div class="container">
+      <div class="list">
+        <span class="badge">Buyer Protection</span>
+        <span class="badge">Verified Authentication</span>
+        <span class="badge">24/7 Support</span>
+        <span class="badge">Secure Payments</span>
+      </div>
+      <p style="color:#64748b;margin-top:10px">© Ivy Dreams  2025 • Mockup prototype</p>
+    </div>
+  </footer>
+</body>
+</html>
